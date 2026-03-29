@@ -1,0 +1,105 @@
+.cta-section {
+  background: var(--clr-bg-dark-2);
+}
+
+.cta-section__card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(0,212,170,0.1) 0%, rgba(43,127,255,0.1) 100%);
+  border: 1px solid rgba(0,212,170,0.2);
+  border-radius: 2rem;
+  padding: 5rem 3rem;
+  text-align: center;
+  box-shadow:
+    0 0 0 1px rgba(0,212,170,0.05),
+    0 40px 100px rgba(0,0,0,0.3),
+    inset 0 1px 0 rgba(255,255,255,0.06);
+}
+
+/* Grid texture */
+.cta-section__grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(ellipse 100% 100% at 50% 50%, black 20%, transparent 80%);
+  pointer-events: none;
+}
+
+/* Orbs */
+.cta-section__orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+.cta-section__orb--1 {
+  width: 500px;
+  height: 500px;
+  top: -200px;
+  left: -100px;
+  background: radial-gradient(circle, rgba(0,212,170,0.2) 0%, transparent 70%);
+}
+.cta-section__orb--2 {
+  width: 400px;
+  height: 400px;
+  bottom: -150px;
+  right: -80px;
+  background: radial-gradient(circle, rgba(43,127,255,0.2) 0%, transparent 70%);
+}
+
+.cta-section__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.cta-section__label {
+  margin-bottom: 1rem;
+}
+
+.cta-section__headline {
+  color: #fff;
+  margin-bottom: 1.25rem;
+  max-width: 600px;
+}
+
+.cta-section__sub {
+  color: var(--txt-dark-secondary);
+  max-width: 520px;
+  margin-bottom: 2.5rem;
+}
+
+.cta-section__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.cta-section__btn-primary {
+  box-shadow: 0 8px 32px rgba(0, 212, 170, 0.4);
+  font-size: 1.05rem;
+}
+.cta-section__btn-primary:hover {
+  box-shadow: 0 12px 48px rgba(0, 212, 170, 0.55);
+}
+
+.cta-section__note {
+  font-size: 0.82rem;
+  color: var(--txt-dark-muted);
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 600px) {
+  .cta-section__card { padding: 3rem 1.5rem; }
+  .cta-section__actions { flex-direction: column; width: 100%; }
+  .cta-section__actions .btn { width: 100%; justify-content: center; }
+}

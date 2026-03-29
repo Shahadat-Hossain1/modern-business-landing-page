@@ -1,0 +1,94 @@
+.hiw {
+  background: var(--clr-bg-dark);
+}
+.hiw .section-header h2,
+.hiw .section-header p { }
+
+.hiw__steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  position: relative;
+}
+
+.hiw__step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.125rem;
+  padding: 2rem;
+  background: var(--clr-surface-dark);
+  border: 1px solid var(--clr-border-dark);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition-base), background var(--transition-base);
+}
+.hiw__step:hover {
+  border-color: rgba(0, 212, 170, 0.2);
+  background: var(--clr-surface-dark-2);
+}
+
+/* Connector */
+.hiw__connector {
+  display: none;
+  position: absolute;
+  top: 50%;
+  right: -1.1rem;
+  width: 2rem;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(0,212,170,0.4) 0%, rgba(43,127,255,0.3) 100%);
+  z-index: 1;
+}
+
+.hiw__icon-wrap {
+  position: relative;
+  display: inline-flex;
+}
+.hiw__icon-bg {
+  width: 60px; height: 60px;
+  background: linear-gradient(135deg, rgba(0,212,170,0.12) 0%, rgba(43,127,255,0.1) 100%);
+  border: 1px solid rgba(0,212,170,0.2);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--clr-teal);
+  transition: transform var(--transition-spring), box-shadow var(--transition-base);
+}
+.hiw__step:hover .hiw__icon-bg {
+  transform: scale(1.08);
+  box-shadow: 0 8px 24px rgba(0, 212, 170, 0.2);
+}
+.hiw__step-number {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  font-weight: 800;
+  background: var(--grad-brand);
+  color: #fff;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0;
+}
+
+.hiw__step-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.015em;
+}
+.hiw__step-desc {
+  font-size: 0.9rem;
+  color: var(--txt-dark-secondary);
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .hiw__steps { grid-template-columns: 1fr; gap: 1.25rem; }
+}
